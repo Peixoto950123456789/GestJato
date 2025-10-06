@@ -1,0 +1,76 @@
+Crie um aplicativo mobile de Gestão de Lava Rápido para uso pessoal (apenas 1 usuário).
+O app deve ser simples, rápido e intuitivo, permitindo registrar serviços, controlar caixa, acompanhar estoque, gerenciar clientes e visualizar relatórios.
+
+⸻
+
+🔑 Estrutura do Aplicativo
+
+1. Tela Inicial – Serviços do Dia
+	•	Exibe data atual e lista de serviços já registrados.
+	•	Botão ➕ Novo Serviço → fluxo rápido:
+	1.	Selecionar cliente existente (lista).
+	2.	Selecionar serviço existente (lista).
+	3.	Digitar valor.
+	4.	Escolher forma de pagamento: Dinheiro, Pix, Cartão ou Fiado.
+	5.	Inserir observação em texto.
+	6.	Inserir até 2 fotos (antes/depois).
+	7.	Inserir tempo gasto no serviço (horas/minutos).
+	•	Após salvar, o serviço aparece na lista do dia.
+
+⸻
+
+2. Aba: Ferramentas
+	•	Caixa
+	•	Mostra:
+	•	💵 Em mãos (valores pagos: dinheiro, Pix, cartão).
+	•	🧾 Fiado (valores pendentes).
+	•	📊 Total (em mãos + fiado).
+	•	Lista de fiados, com opção de marcar como pago.
+	•	Estoque
+	•	Cadastro de produtos (nome, quantidade).
+	•	Registro de uso manual por serviço.
+	•	Alerta quando estoque estiver baixo.
+	•	Relatórios
+	•	Filtro por período (De: ___ Até: ___).
+	•	Mostrar:
+	•	Receita total.
+	•	Ticket médio.
+	•	Receita por cliente.
+	•	Receita por grupo.
+	•	Receita por serviço.
+	•	Gráficos em pizza (formas de pagamento, serviços mais usados, receita por grupo de cliente).
+	•	Gerenciar
+	•	Criar/editar Clientes (nome + grupo).
+	•	Criar/editar Serviços (ex.: Lavagem, Cera, Motor, Restauração de plásticos, etc).
+
+⸻
+
+3. Aba: Clientes
+	•	Lista de clientes cadastrados.
+	•	Ao clicar em um cliente, exibir:
+	•	Histórico de serviços.
+	•	Valores pagos.
+	•	Fiados em aberto.
+	•	Total gasto no período.
+
+⸻
+
+4. Funcionalidades Extras
+	•	Backup automático em nuvem (Google Drive ou iCloud).
+	•	Alertas push:
+	•	Lavagem agendada.
+	•	Produto em baixo estoque.
+	•	Fiado em aberto há mais de X dias.
+	•	Relatórios e caixa devem ser atualizados em tempo real.
+
+⸻
+
+🎯 Requisitos de UX
+	•	Registro de um carro deve levar no máximo 2 minutos.
+	•	Tela limpa e intuitiva.
+	•	Menu com 3 abas principais:
+	•	Início (serviços do dia).
+	•	Ferramentas (caixa, estoque, relatórios, gerenciar).
+	•	Clientes.
+
+Gere um link ou QR code do meu sandbox, para que eu possa abrir diretamente no meu celular e instalar como app (PWA), mantendo todas as funcionalidades ativas, incluindo criação de clientes, serviços e atualização de status. Forneça instruções claras de instalação no celular.
